@@ -1,0 +1,6 @@
+{
+  "name": "Prad AI",
+  "description": "Prad is a powerful, human-friendly AI assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
